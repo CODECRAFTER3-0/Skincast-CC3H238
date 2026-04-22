@@ -33,10 +33,11 @@ const Navbar = () => {
 
   const navLinks = [
     { name: 'Home', path: '/' },
-    { name: 'Weather Sync', path: '/weather' },
-    { name: 'Smart Routines', path: '/routines' },
+    // { name: 'Weather Sync', path: '/weather' },
+    // { name: 'Smart Routines', path: '/routines' },
     { name: 'My Profile', path: '/profile' },
-    { name: 'Analysis', path: '/analysis' }
+    { name: 'Analysis', path: '/analysis' },
+    { name: 'About Us', path: '/about' }
   ];
 
   const handleSignOut = async () => {
@@ -76,7 +77,7 @@ const Navbar = () => {
             </div>
             <div>
               <span className="text-lg sm:text-xl md:text-2xl font-bold text-gray-800">
-                Skin<span className="text-primary">Sync</span>
+                Skin<span className="text-primary">Cast</span>
               </span>
             </div>
           </NavLink>

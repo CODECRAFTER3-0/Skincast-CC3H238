@@ -20,6 +20,7 @@ export const AnalysisProvider = ({ children }) => {
 
       const res = await api.post("/api/recommendation/analyze", profileData);
       const result = res.data;
+      console.log(result.products)
 
       const formatted = {
         location: result.location || profileData.location || "Unknown",
@@ -38,7 +39,14 @@ export const AnalysisProvider = ({ children }) => {
       setAnalysis(formatted);
 
       // 🔥 SAVE HERE
-      localStorage.setItem("analysis", JSON.stringify(formatted));
+       localStorage.setItem("analysis", JSON.stringify(formatted));
+
+      // ✅ Save history
+      const oldHistory = JSON.parse(localStorage.getItem("analysisHistory")) || [];
+
+      const updatedHistory = [formatted, ...oldHistory];
+
+      localStorage.setItem("analysisHistory", JSON.stringify(updatedHistory));
 
     } catch (err) {
       setError(err.message);

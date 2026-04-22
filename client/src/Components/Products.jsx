@@ -179,9 +179,9 @@ const ProductsSection = () => {
                 />
 
                 {/* 🔥 MATCH BADGE */}
-                <div className={`absolute top-3 left-3 px-3 py-1 text-xs font-bold text-white rounded-full shadow z-10 ${getMatchColor(matchPercent)}`}>
+                {/* <div className={`absolute top-3 left-3 px-3 py-1 text-xs font-bold text-white rounded-full shadow z-10 ${getMatchColor(matchPercent)}`}>
                   {matchPercent}% Match
-                </div>
+                </div> */}
 
                 {/* SAVE BUTTON */}
                 <button
